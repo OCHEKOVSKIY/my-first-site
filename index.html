@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="ru" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CINESTATIC — видеопродакшн для бизнеса</title>
+  <meta name="description" content="CINESTATIC — продакшн из Санкт-Петербурга. Рекламные и имиджевые ролики, съёмка мероприятий, онлайн-трансляции, подкасты и графика.">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="CINESTATIC — визуальные решения для бизнеса">
+  <meta property="og:description" content="Рекламные и имиджевые ролики, съёмка мероприятий, трансляции, подкасты и графика.">
+  <meta property="og:image" content="images/content/hero-poster.webp">
+  <meta name="theme-color" content="#0f0f0f">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="images/ui/favicons/32x32.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="images/ui/favicons/16x16.png" type="image/png" sizes="16x16">
+  <link rel="apple-touch-icon" href="images/ui/favicons/apple-touch-icon.png">
+
+  <link rel="preload" href="fonts/inter-tight-800-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/styles.css">
+
+  <!-- тема ставится до отрисовки, иначе светлая тема мигает тёмной при загрузке -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти к содержимому</a>
+
+  <header class="header">
+    <div class="header__inner container">
+      <a class="header__logo" href="#top" aria-label="CINESTATIC — на главную">
+        <img class="header__logo-image" src="images/ui/logo.svg" alt="" width="180" height="24">
+      </a>
+
+      <nav class="nav" id="main-nav" aria-label="Основное меню">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="#services">Услуги</a></li>
+          <li class="nav__item"><a class="nav__link" href="#projects">Проекты</a></li>
+          <li class="nav__item"><a class="nav__link" href="#spief">ПМЭФ</a></li>
+          <li class="nav__item"><a class="nav__link" href="#about">О нас</a></li>
+          <li class="nav__item"><a class="nav__link" href="#contacts">Контакты</a></li>
+        </ul>
+        <a class="nav__phone" href="tel:+79312154444">+7 931 215-44-44</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="theme-toggle" type="button" aria-label="Включить светлую тему">
+          <svg class="theme-toggle__icon theme-toggle__icon--sun" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="12" r="5" fill="currentColor"/>
+            <path d="M12 1v3M12 20v3M1 12h3M20 12h3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+          </svg>
+          <svg class="theme-toggle__icon theme-toggle__icon--moon" width="20" height="20" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z" fill="currentColor"/>
+          </svg>
+        </button>
+
+        <button class="burger" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+          <span class="burger__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top" aria-labelledby="hero-title">
+      <video class="hero__video" muted loop playsinline preload="none" poster="images/content/hero-poster.webp" aria-hidden="true">
+        <source src="video/hero.mp4" type="video/mp4">
+      </video>
+      <button class="hero__pause" type="button" hidden>Остановить фон</button>
+
+      <div class="hero__content container">
+        <p class="hero__label">[ видеопродакшн, Санкт-Петербург ]</p>
+        <h1 class="hero__title" id="hero-title">Визуальные решения для&nbsp;бизнеса</h1>
+        <p class="hero__text">Снимаем рекламу, имиджевые ролики и&nbsp;мероприятия. Берём проект от&nbsp;идеи до&nbsp;готового видео.</p>
+        <div class="hero__buttons">
+          <a class="button button--accent" href="https://storage.yandexcloud.net/unityprod/SHOWREEL%20CINESTATIC%20-%20V1.MP4" data-video data-title="Шоурил CINESTATIC">Смотреть шоурил</a>
+          <a class="button button--outline" href="#contacts">Обсудить проект</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <p class="section__label">[ услуги ]</p>
+        <h2 class="section__title" id="services-title">Что мы делаем</h2>
+
+        <ul class="services__list">
+          <li class="services__item">
+            <article class="service-card">
+              <span class="service-card__number">0-01</span>
+              <h3 class="service-card__title">Видеосъёмка</h3>
+              <p class="service-card__text">Рекламные ролики, имиджевые и&nbsp;промо-видео, контент для соцсетей.</p>
+            </article>
+          </li>
+          <li class="services__item">
+            <article class="service-card">
+              <span class="service-card__number">0-02</span>
+              <h3 class="service-card__title">Медиасопровождение мероприятий</h3>
+              <p class="service-card__text">Фото и&nbsp;видео деловой программы. Первые кадры отдаём через 10&nbsp;минут после съёмки.</p>
+            </article>
+          </li>
+          <li class="services__item">
+            <article class="service-card">
+              <span class="service-card__number">0-03</span>
+              <h3 class="service-card__title">Онлайн-трансляции</h3>
+              <p class="service-card__text">Многокамерные трансляции конференций, фестивалей и&nbsp;концертов.</p>
+            </article>
+          </li>
+          <li class="services__item">
+            <article class="service-card">
+              <span class="service-card__number">0-04</span>
+              <h3 class="service-card__title">Подкасты и&nbsp;интервью</h3>
+              <p class="service-card__text">В&nbsp;студии или на&nbsp;выезде: свет, звук, несколько камер и&nbsp;монтаж.</p>
+            </article>
+          </li>
+          <li class="services__item">
+            <article class="service-card">
+              <span class="service-card__number">0-05</span>
+              <h3 class="service-card__title">Графика и&nbsp;AI-контент</h3>
+              <p class="service-card__text">Моушн-дизайн, 2D и&nbsp;3D-графика, генерация изображений.</p>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <p class="section__label">[ проекты ]</p>
+        <h2 class="section__title" id="projects-title">Видеопортфолио</h2>
+
+        <div class="filter" role="group" aria-label="Фильтр проектов">
+          <button class="filter__button filter__button--active" type="button" data-filter="all" aria-pressed="true">Все</button>
+          <button class="filter__button" type="button" data-filter="ad" aria-pressed="false">Реклама</button>
+          <button class="filter__button" type="button" data-filter="promo" aria-pressed="false">Промо</button>
+          <button class="filter__button" type="button" data-filter="hr" aria-pressed="false">HR</button>
+          <button class="filter__button" type="button" data-filter="report" aria-pressed="false">Репортаж</button>
+        </div>
+        <p class="projects__status visually-hidden" aria-live="polite"></p>
+
+        <ul class="projects__list">
+          <li class="projects__item" data-category="ad">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/sber-devices.webp" alt="Девочка стоит в детской комнате" width="960" height="540" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/Sber%20Devices.mp4" data-video data-title="Sber Devices">Sber Devices<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Реклама</span> <time datetime="PT1M9S">01:09</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="promo">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/ormatek.webp" alt="Сотрудники в цеху у стопок матрасов" width="960" height="540" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/ORMATEK%2025.mp4" data-video data-title="ORMATEK">ORMATEK<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Промо</span> <time datetime="PT58S">00:58</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="report">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/spief-2025.webp" alt="Заставка ПМЭФ-2025 на фоне здания форума" width="960" height="540" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/%D0%9F%D0%9C%D0%AD%D0%A4%202025.mp4" data-video data-title="ПМЭФ 2025">ПМЭФ 2025<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Репортаж</span> <time datetime="PT1M17S">01:17</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="promo">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/arkaim.webp" alt="Рабочий режет металл, летят искры" width="960" height="540" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/ARKAIM%20-%20Portfolio.mp4" data-video data-title="Аркаим">Аркаим<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Промо</span> <time datetime="PT1M20S">01:20</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="hr">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/finntrail.webp" alt="Сотрудница рассказывает о компании в офисе" width="960" height="540" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/Finntrail%20HR.mp4" data-video data-title="Finntrail">Finntrail<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>HR</span> <time datetime="PT2M13S">02:13</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="hr">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/ktk-group.webp" alt="Морские контейнеры на терминале" width="960" height="402" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/KTK%20GROUP.mp4" data-video data-title="KTK Group">KTK Group<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>HR</span> <time datetime="PT1M15S">01:15</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="promo">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/oil-terminal.webp" alt="Трубопроводы на территории нефтяного терминала" width="960" height="436" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/Petersburg%20Oil%20Terminal.mp4" data-video data-title="Петербургский нефтяной терминал">Петербургский нефтяной терминал<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Промо</span> <time datetime="PT1M18S">01:18</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="report">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/crystal.webp" alt="Гости на презентации санатория" width="960" height="540" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/Crystal.mp4" data-video data-title="Санаторий Crystal">Санаторий Crystal<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Репортаж</span> <time datetime="PT1M27S">01:27</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="promo">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/tim-junior.webp" alt="Школьница собирает рюкзак в классе" width="960" height="408" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/%D0%A2%D0%98%D0%9C%20%D0%AE%D0%BD%D0%B8%D0%BE%D1%80%202024%20-%20%D0%9F%D1%80%D0%BE%D0%BC%D0%BE.mp4" data-video data-title="ТИМ Юниор">ТИМ Юниор<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Промо</span> <time datetime="PT1M31S">01:31</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="promo">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/basketball.webp" alt="Баскетболист перед игрой" width="960" height="506" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/%D0%91%D0%B0%D1%81%D0%BA%D0%B5%D1%82%D0%B1%D0%BE%D0%BB%20%D0%93%D0%B5%D1%80%D1%86%D0%B5%D0%BD%D0%B0%202024.mp4" data-video data-title="Баскетбольная сборная">Баскетбольная сборная<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Промо</span> <time datetime="PT1M17S">01:17</time></p>
+              </div>
+            </article>
+          </li>
+          <li class="projects__item" data-category="promo">
+            <article class="project-card">
+              <img class="project-card__image" src="images/projects/morskaya-party.webp" alt="Гости танцуют на вечеринке" width="960" height="540" loading="lazy">
+              <div class="project-card__info">
+                <h3 class="project-card__title">
+                  <a class="project-card__link" href="https://storage.yandexcloud.net/unityprod/Morskaya%20Party.mp4" data-video data-title="Morskaya Party">Morskaya Party<span class="visually-hidden"> — смотреть ролик</span></a>
+                </h3>
+                <p class="project-card__meta"><span>Промо</span> <time datetime="PT40S">00:40</time></p>
+              </div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="spief section" id="spief" aria-labelledby="spief-title">
+      <div class="container">
+        <p class="section__label">[ кейс ]</p>
+        <h2 class="section__title" id="spief-title">ПМЭФ 2023–2026</h2>
+        <p class="spief__text">Четыре года подряд снимаем Петербургский международный экономический форум. Работаем на&nbsp;80 компаний одновременно: фото и&nbsp;видео стендов, деловой программы и&nbsp;переговоров. Первые кадры уходят клиенту через 10&nbsp;минут после съёмки.</p>
+
+        <ul class="stats">
+          <li class="stats__item">
+            <span class="stats__number" data-count="50000">50&nbsp;000</span>
+            <span class="stats__caption">исходных фотографий</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__number" data-count="4800">4&nbsp;800</span>
+            <span class="stats__caption">исходных видео</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__number" data-count="460" data-suffix="+">460+</span>
+            <span class="stats__caption">часов съёмки</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__number" data-count="45">45</span>
+            <span class="stats__caption">человек в&nbsp;команде</span>
+          </li>
+          <li class="stats__item">
+            <span class="stats__number" data-count="80">80</span>
+            <span class="stats__caption">компаний-клиентов</span>
+          </li>
+        </ul>
+
+        <h3 class="clients__title">Мероприятия, где мы работали</h3>
+        <ul class="clients">
+          <li class="clients__item"><img class="clients__logo" src="images/clients/spief.webp" alt="Петербургский международный экономический форум" width="429" height="164" loading="lazy"></li>
+          <li class="clients__item"><img class="clients__logo" src="images/clients/roscongress.webp" alt="Росконгресс" width="428" height="55" loading="lazy"></li>
+          <li class="clients__item"><img class="clients__logo" src="images/clients/eef.webp" alt="Восточный экономический форум" width="412" height="135" loading="lazy"></li>
+          <li class="clients__item"><img class="clients__logo" src="images/clients/legal-forum.webp" alt="Петербургский международный юридический форум" width="428" height="122" loading="lazy"></li>
+          <li class="clients__item"><img class="clients__logo" src="images/clients/russia-africa.webp" alt="Россия — Африка" width="431" height="30" loading="lazy"></li>
+          <li class="clients__item"><img class="clients__logo" src="images/clients/arktika.webp" alt="Арктика — территория диалога" width="205" height="155" loading="lazy"></li>
+          <li class="clients__item"><img class="clients__logo" src="images/clients/wine-forum.webp" alt="Российский винодельческий форум" width="432" height="148" loading="lazy"></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="container about__inner">
+        <div class="about__intro">
+          <p class="section__label">[ о нас ]</p>
+          <h2 class="section__title" id="about-title">Как мы работаем</h2>
+          <p class="about__text">CINESTATIC — команда продюсеров, режиссёров, операторов и&nbsp;монтажёров. Своя техника, свой пост-продакшн и&nbsp;понятный процесс без сюрпризов.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="steps__item">
+            <h3 class="steps__title">Подготовка</h3>
+            <p class="steps__text">Бриф, концепция и&nbsp;сценарий, подбор локаций и&nbsp;команды.</p>
+          </li>
+          <li class="steps__item">
+            <h3 class="steps__title">Съёмка</h3>
+            <p class="steps__text">Брифинг команды, монтаж оборудования и&nbsp;сам съёмочный день.</p>
+          </li>
+          <li class="steps__item">
+            <h3 class="steps__title">Постпродакшн</h3>
+            <p class="steps__text">Монтаж, цветокоррекция, звук и&nbsp;графика.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts" aria-labelledby="contacts-title">
+      <div class="container contacts__inner">
+        <div class="contacts__info">
+          <p class="section__label">[ для связи ]</p>
+          <h2 class="section__title" id="contacts-title">Обсудим проект?</h2>
+          <p class="contacts__text">Расскажите, что нужно снять. Ответим в&nbsp;течение рабочего дня.</p>
+          <address class="contacts__address">
+            <a class="contacts__link" href="tel:+79312154444">+7 931 215-44-44</a>
+            <a class="contacts__link" href="mailto:shishkin@cinestatic.ru">shishkin@cinestatic.ru</a>
+          </address>
+        </div>
+
+        <form class="form" action="mailto:shishkin@cinestatic.ru" method="post" enctype="text/plain">
+          <div class="form__field">
+            <label class="form__label" for="form-name">Имя</label>
+            <input class="form__input" id="form-name" name="name" type="text" autocomplete="name" required minlength="2" aria-describedby="form-name-error">
+            <p class="form__error" id="form-name-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="form-contact">Телефон или e-mail</label>
+            <input class="form__input" id="form-contact" name="contact" type="text" autocomplete="email" required aria-describedby="form-contact-error">
+            <p class="form__error" id="form-contact-error"></p>
+          </div>
+          <div class="form__field">
+            <label class="form__label" for="form-message">Задача</label>
+            <textarea class="form__input form__input--textarea" id="form-message" name="message" rows="5" required minlength="10" aria-describedby="form-message-error"></textarea>
+            <p class="form__error" id="form-message-error"></p>
+          </div>
+          <button class="button button--accent form__submit" type="submit">Отправить заявку</button>
+          <p class="form__status" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <img class="footer__logo" src="images/ui/logo.svg" alt="CINESTATIC" width="160" height="21" loading="lazy">
+      <p class="footer__copy">© 2026 CINESTATIC</p>
+      <p class="footer__updated" hidden>Сайт обновлён: <time class="footer__date" datetime="2026-12-09">9 декабря 2026 г.</time></p>
+    </div>
+  </footer>
+
+  <dialog class="modal" aria-labelledby="modal-title">
+    <div class="modal__header">
+      <h2 class="modal__title" id="modal-title">Видео</h2>
+      <button class="modal__close" type="button" aria-label="Закрыть видео">
+        <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <video class="modal__video" controls playsinline preload="none"></video>
+  </dialog>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="js/menu.js"></script>
+  <script src="js/filter.js"></script>
+  <script src="js/modal.js"></script>
+  <script src="js/form.js"></script>
+  <script src="js/github.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
