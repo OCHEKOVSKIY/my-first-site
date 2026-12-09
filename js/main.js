@@ -7,4 +7,3 @@ initFilter();
 initModal();
 initHeroVideo();
 initAnimations();
-showLastUpdate();

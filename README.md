@@ -13,7 +13,7 @@
 - JavaScript (ES6+, `'use strict'`, без фреймворков)
 - [GSAP](https://gsap.com/) + ScrollTrigger для анимаций
 - normalize.css для сброса стилей
-- GitHub API (`fetch`) и localStorage
+- localStorage для сохранения темы
 
 ## Как запустить
 
@@ -25,7 +25,7 @@ cd my-first-site
 python3 -m http.server 8000
 ```
 
-Потом открыть http://localhost:8000. Можно и просто открыть `index.html` в браузере, но запрос к GitHub API лучше проверять через локальный сервер.
+Потом открыть http://localhost:8000. Можно и просто открыть `index.html` в браузере.
 
 ## Что умеет сайт
 
@@ -35,7 +35,6 @@ python3 -m http.server 8000
 4. **Светлая и тёмная тема.** Выбор сохраняется в localStorage.
 5. **Фоновое видео** на первом экране с кнопкой паузы.
 6. **Анимации GSAP:** появление блоков при скролле и счётчики цифр.
-7. **Дата обновления сайта** в подвале, берётся из GitHub API.
 
 ## Структура
 
@@ -50,7 +49,6 @@ js/
   menu.js        бургер-меню
   filter.js      фильтр проектов
   modal.js       окно с видео
-  github.js      запрос к GitHub API
   animation.js   GSAP и фоновое видео
   main.js        запуск всего остального
 fonts/           Inter Tight в woff2
