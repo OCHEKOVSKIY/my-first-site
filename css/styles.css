@@ -67,7 +67,6 @@
   --color-accent-text: #db6c36;
   --color-on-accent: #0f0f0f;
   --color-border: rgba(255, 255, 255, 0.14);
-  --color-error: #ff8a6b;
 
   --font-main: "Inter Tight", Arial, sans-serif;
 
@@ -92,7 +91,6 @@
   --color-muted: #5c5750;
   --color-accent-text: #a8471a;
   --color-border: rgba(0, 0, 0, 0.15);
-  --color-error: #b3261e;
 }
 
 /* Общие стили */
@@ -249,10 +247,6 @@ ol {
   background-color: #e8834f;
 }
 
-.button--accent:disabled {
-  cursor: wait;
-  opacity: 0.6;
-}
 
 .button--outline {
   color: #ffffff;
@@ -792,12 +786,7 @@ ol {
   color: var(--color-muted);
 }
 
-/* Контакты и форма */
-
-.contacts__inner {
-  display: grid;
-  gap: var(--space-l);
-}
+/* Контакты */
 
 .contacts__text {
   margin-bottom: var(--space-l);
@@ -821,63 +810,6 @@ ol {
 
 .contacts__link:hover {
   color: var(--color-accent-text);
-}
-
-.form {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-m);
-}
-
-.form__field {
-  display: flex;
-  flex-direction: column;
-  gap: var(--space-xs);
-}
-
-.form__label {
-  font-size: 0.875rem;
-  color: var(--color-muted);
-}
-
-.form__input {
-  width: 100%;
-  padding: 0.75rem 0;
-  font: inherit;
-  font-size: 1.125rem;
-  color: var(--color-text);
-  background: none;
-  border: none;
-  border-bottom: 1px solid var(--color-border);
-  border-radius: 0;
-  transition: border-color var(--transition);
-}
-
-.form__input:focus {
-  border-bottom-color: var(--color-accent);
-}
-
-.form__input[aria-invalid="true"] {
-  border-bottom-color: var(--color-error);
-}
-
-.form__input--textarea {
-  min-height: 7.5rem;
-  resize: vertical;
-}
-
-.form__error,
-.form__status {
-  min-height: 1.25rem;
-  font-size: 0.875rem;
-}
-
-.form__error {
-  color: var(--color-error);
-}
-
-.form__submit {
-  align-self: flex-start;
 }
 
 /* Подвал */
@@ -1041,8 +973,7 @@ ol {
     grid-template-columns: repeat(7, 1fr);
   }
 
-  .about__inner,
-  .contacts__inner {
+  .about__inner {
     grid-template-columns: 1fr 1fr;
     gap: var(--space-xl);
   }

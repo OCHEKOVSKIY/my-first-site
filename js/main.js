@@ -5,7 +5,6 @@ initThemeToggle();
 initMenu();
 initFilter();
 initModal();
-initForm();
 initHeroVideo();
 initAnimations();
 showLastUpdate();

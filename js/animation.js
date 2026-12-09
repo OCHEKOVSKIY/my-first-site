@@ -28,7 +28,7 @@ function animateHero() {
 }
 
 function animateOnScroll() {
-  const elements = gsap.utils.toArray('.section__title, .service-card, .projects__list, .stats__item, .clients, .steps__item, .form');
+  const elements = gsap.utils.toArray('.section__title, .service-card, .projects__list, .stats__item, .clients, .steps__item, .contacts__address');
 
   elements.forEach((element) => {
     gsap.from(element, {
