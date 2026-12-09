@@ -86,7 +86,7 @@ function sendForm(form) {
   const subject = 'Заявка с сайта';
   const body = `Имя: ${data.get('name')}\nКонтакт: ${data.get('contact')}\n\n${data.get('message')}`;
 
-  window.location.href = `${form.action}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:${form.dataset.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
 
   status.textContent = 'Открываем почтовую программу. Если она не открылась, напишите нам на shishkin@cinestatic.ru';
   form.reset();
