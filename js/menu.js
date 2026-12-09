@@ -5,37 +5,46 @@ function initMenu() {
   const nav = document.querySelector('.nav');
   if (!burger || !nav) return;
 
-  function setMenuOpen(isOpen) {
-    burger.setAttribute('aria-expanded', String(isOpen));
-    burger.setAttribute('aria-label', isOpen ? 'Закрыть меню' : 'Открыть меню');
-    nav.classList.toggle('nav--open', isOpen);
-    document.body.classList.toggle('no-scroll', isOpen);
+  function openMenu() {
+    burger.setAttribute('aria-expanded', 'true');
+    burger.setAttribute('aria-label', 'Закрыть меню');
+    nav.classList.add('nav--open');
+    document.body.classList.add('no-scroll');
+  }
+
+  function closeMenu() {
+    burger.setAttribute('aria-expanded', 'false');
+    burger.setAttribute('aria-label', 'Открыть меню');
+    nav.classList.remove('nav--open');
+    document.body.classList.remove('no-scroll');
   }
 
   burger.addEventListener('click', () => {
-    const isOpen = burger.getAttribute('aria-expanded') === 'true';
-    setMenuOpen(!isOpen);
+    if (nav.classList.contains('nav--open')) {
+      closeMenu();
+    } else {
+      openMenu();
+    }
   });
 
-  // один обработчик на всё меню: клик по любой ссылке закрывает его
+  // клик по ссылке внутри меню закрывает его
   nav.addEventListener('click', (event) => {
     if (event.target.closest('a')) {
-      setMenuOpen(false);
+      closeMenu();
     }
   });
 
   document.addEventListener('keydown', (event) => {
     if (event.key === 'Escape' && nav.classList.contains('nav--open')) {
-      setMenuOpen(false);
+      closeMenu();
       burger.focus();
     }
   });
 
-  // если окно растянули до десктопа с открытым меню, закрываем его
-  const desktopQuery = window.matchMedia('(min-width: 1025px)');
-  desktopQuery.addEventListener('change', (event) => {
-    if (event.matches) {
-      setMenuOpen(false);
+  // на десктопе бургера нет, поэтому при расширении окна меню закрываем
+  window.addEventListener('resize', () => {
+    if (window.innerWidth > 1024) {
+      closeMenu();
     }
   });
 }

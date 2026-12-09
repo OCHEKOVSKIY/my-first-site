@@ -2,46 +2,41 @@
 
 function initFilter() {
   const filter = document.querySelector('.filter');
+  const buttons = document.querySelectorAll('.filter__button');
   const items = document.querySelectorAll('.projects__item');
   const status = document.querySelector('.projects__status');
-  if (!filter || items.length === 0) return;
+  if (!filter) return;
 
-  // делегирование: один обработчик на всю группу кнопок
+  // один обработчик на все кнопки фильтра
   filter.addEventListener('click', (event) => {
     const button = event.target.closest('.filter__button');
+    if (!button) return;
 
-    // повторный клик по уже выбранной кнопке ничего не делает
-    if (!button || button.classList.contains('filter__button--active')) return;
+    // если кнопка уже выбрана, ничего не делаем
+    if (button.classList.contains('filter__button--active')) return;
 
-    setActiveButton(filter, button);
-    const visibleItems = showCategory(items, button.dataset.filter);
+    buttons.forEach((item) => {
+      item.classList.remove('filter__button--active');
+      item.setAttribute('aria-pressed', 'false');
+    });
+    button.classList.add('filter__button--active');
+    button.setAttribute('aria-pressed', 'true');
 
-    if (status) {
-      status.textContent = `Показано проектов: ${visibleItems.length}`;
-    }
+    const visibleItems = showProjects(items, button.dataset.filter);
+    status.textContent = `Показано проектов: ${visibleItems.length}`;
     animateProjects(visibleItems);
   });
 }
 
-function setActiveButton(filter, activeButton) {
-  const buttons = filter.querySelectorAll('.filter__button');
-
-  buttons.forEach((button) => {
-    const isActive = button === activeButton;
-    button.classList.toggle('filter__button--active', isActive);
-    button.setAttribute('aria-pressed', String(isActive));
-  });
-}
-
-function showCategory(items, category) {
+function showProjects(items, category) {
   const visibleItems = [];
 
   items.forEach((item) => {
-    const isVisible = category === 'all' || item.dataset.category === category;
-    item.hidden = !isVisible;
-
-    if (isVisible) {
+    if (category === 'all' || item.dataset.category === category) {
+      item.hidden = false;
       visibleItems.push(item);
+    } else {
+      item.hidden = true;
     }
   });
 
